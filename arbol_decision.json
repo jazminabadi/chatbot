@@ -1,0 +1,366 @@
+
+{
+  "inicio": {
+    "id": "inicio",
+    "texto": "¡Hola! Bienvenido a autos.com 🚗 ¿En qué puedo ayudarte? Elegí una opción para comenzar.",
+    "opciones": [
+      {
+        "texto": "¿Qué modelos tenés?",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Consultar presupuesto",
+        "siguiente": "presupuesto"
+      },
+      {
+        "texto": "Financiación",
+        "siguiente": "financiacion"
+      },
+      {
+        "texto": "Ubicación y horarios",
+        "siguiente": "ubicacion"
+      },
+      {
+        "texto": "Ver mis elecciones",
+        "siguiente": "mis_elecciones"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "modelos": {
+    "id": "modelos",
+    "texto": "¡Tenemos diferentes tipos de vehículos! ¿Qué tipo de auto estás buscando?",
+    "opciones": [
+      {
+        "texto": "Autos",
+        "siguiente": "autos",
+        "guardar": {
+          "campo": "tipo",
+          "valor": "Autos"
+        }
+      },
+      {
+        "texto": "SUV",
+        "siguiente": "suv",
+        "guardar": {
+          "campo": "tipo",
+          "valor": "SUV"
+        }
+      },
+      {
+        "texto": "Camionetas",
+        "siguiente": "camionetas",
+        "guardar": {
+          "campo": "tipo",
+          "valor": "Camionetas"
+        }
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "autos": {
+    "id": "autos",
+    "texto": "¡Perfecto! 🚗 En nuestra sección de autos podés encontrar modelos como Toyota Corolla, Volkswagen Polo y Fiat Cronos. ¿Qué marca te interesa?",
+    "opciones": [
+      {
+        "texto": "Toyota",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Toyota"
+        }
+      },
+      {
+        "texto": "Volkswagen",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Volkswagen"
+        }
+      },
+      {
+        "texto": "Fiat",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Fiat"
+        }
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "suv": {
+    "id": "suv",
+    "texto": "¡Buena elección! Tenemos como ejemplos de SUV modelos como Toyota Corolla Cross, Volkswagen T-Cross y Fiat Pulse. ¿Qué marca te interesa?",
+    "opciones": [
+      {
+        "texto": "Toyota",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Toyota"
+        }
+      },
+      {
+        "texto": "Volkswagen",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Volkswagen"
+        }
+      },
+      {
+        "texto": "Fiat",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Fiat"
+        }
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "camionetas": {
+    "id": "camionetas",
+    "texto": "¡Tenemos opciones de camionetas! Algunos modelos conocidos son Toyota Hilux, Ford Ranger y Volkswagen Amarok. ¿Qué marca te interesa?",
+    "opciones": [
+      {
+        "texto": "Toyota",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Toyota"
+        }
+      },
+      {
+        "texto": "Ford",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Ford"
+        }
+      },
+      {
+        "texto": "Volkswagen",
+        "siguiente": "respuesta_marca",
+        "guardar": {
+          "campo": "marca",
+          "valor": "Volkswagen"
+        }
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "respuesta_marca": {
+    "id": "respuesta_marca",
+    "texto": "¡Excelente! Elegiste la marca {{marca}}. Podemos seguir viendo opciones y encontrar un vehículo que se adapte a lo que buscás.",
+    "opciones": [
+      {
+        "texto": "Consultar presupuesto",
+        "siguiente": "presupuesto"
+      },
+      {
+        "texto": "Ver otros modelos",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Ver mis elecciones",
+        "siguiente": "mis_elecciones"
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "presupuesto": {
+    "id": "presupuesto",
+    "texto": "¡Vamos a encontrar una opción para vos! ¿Cuál es tu presupuesto aproximado?",
+    "opciones": [
+      {
+        "texto": "Menos de $15 millones",
+        "siguiente": "respuesta_presupuesto",
+        "guardar": {
+          "campo": "presupuesto",
+          "valor": "Menos de $15 millones"
+        }
+      },
+      {
+        "texto": "Entre $15 y $30 millones",
+        "siguiente": "respuesta_presupuesto",
+        "guardar": {
+          "campo": "presupuesto",
+          "valor": "Entre $15 y $30 millones"
+        }
+      },
+      {
+        "texto": "Más de $30 millones",
+        "siguiente": "respuesta_presupuesto",
+        "guardar": {
+          "campo": "presupuesto",
+          "valor": "Más de $30 millones"
+        }
+      },
+      {
+        "texto": "Todavía no lo sé",
+        "siguiente": "respuesta_presupuesto",
+        "guardar": {
+          "campo": "presupuesto",
+          "valor": "Todavía no definido"
+        }
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "respuesta_presupuesto": {
+    "id": "respuesta_presupuesto",
+    "texto": "¡Perfecto! Tu presupuesto elegido es: {{presupuesto}}. Podemos utilizarlo como referencia para buscar un vehículo adecuado. Los precios y la disponibilidad se deben confirmar con la agencia.",
+    "opciones": [
+      {
+        "texto": "Ver modelos",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Ver mis elecciones",
+        "siguiente": "mis_elecciones"
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "financiacion": {
+    "id": "financiacion",
+    "texto": "¡Claro! En autos.com contamos con opciones de financiación. Podés consultar por planes de cuotas, anticipos y diferentes alternativas de pago. Las condiciones dependen del vehículo y de la financiación disponible.",
+    "opciones": [
+      {
+        "texto": "Ver modelos",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Consultar presupuesto",
+        "siguiente": "presupuesto"
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "ubicacion": {
+    "id": "ubicacion",
+    "texto": "¡Gracias por tu interés! Para conocer la dirección, los horarios y coordinar una visita, podés comunicarte con nuestra agencia. Esta versión de demostración todavía no tiene una sucursal configurada.",
+    "opciones": [
+      {
+        "texto": "Ver modelos",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Consultar financiación",
+        "siguiente": "financiacion"
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "mis_elecciones": {
+    "id": "mis_elecciones",
+    "texto": "¡Estas son tus elecciones hasta ahora! 🚗\n\nTipo de vehículo: {{tipo}}\nMarca: {{marca}}\nPresupuesto: {{presupuesto}}\n\nVoy a tener en cuenta estas preferencias mientras dure nuestra conversación.",
+    "opciones": [
+      {
+        "texto": "Ver modelos",
+        "siguiente": "modelos"
+      },
+      {
+        "texto": "Cambiar presupuesto",
+        "siguiente": "presupuesto"
+      },
+      {
+        "texto": "Volver al menú",
+        "siguiente": "inicio"
+      },
+      {
+        "texto": "Terminar conversación",
+        "siguiente": "finalizar"
+      }
+    ]
+  },
+
+  "finalizar": {
+    "id": "finalizar",
+    "texto": "¡Gracias por visitar autos.com! 🚗 Fue un gusto ayudarte. Cuando quieras, podés comenzar una nueva conversación.",
+    "opciones": [
+      {
+        "texto": "Volver a empezar",
+        "reiniciar": true
+      }
+    ]
+  }
+}
